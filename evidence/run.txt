@@ -1,0 +1,3 @@
+baseline {'accepted': 4, 'denied': 16}
+protected {'denied': 14, 'rate_limited': 6}
+48 eventos sintéticos; relatório: evidence/simulation.csv

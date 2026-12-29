@@ -1,0 +1,12 @@
+test_account_limit (test_lab.LabTests.test_account_limit) ... ok
+test_baseline_accepts_valid (test_lab.LabTests.test_baseline_accepts_valid) ... ok
+test_complete_matrix (test_lab.LabTests.test_complete_matrix) ... ok
+test_independent_execution (test_lab.LabTests.test_independent_execution) ... ok
+test_invalid_denied (test_lab.LabTests.test_invalid_denied) ... ok
+test_mfa (test_lab.LabTests.test_mfa) ... ok
+test_source_limit (test_lab.LabTests.test_source_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

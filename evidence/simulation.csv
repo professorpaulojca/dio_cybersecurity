@@ -1,0 +1,49 @@
+scenario,mode,sequence,account,source,decision
+FTP / brute force,baseline,1,lab-a,origem-a,denied
+FTP / brute force,baseline,2,lab-a,origem-a,denied
+FTP / brute force,baseline,3,lab-a,origem-a,denied
+FTP / brute force,baseline,4,lab-a,origem-a,denied
+FTP / brute force,baseline,5,lab-a,origem-a,accepted
+FTP / brute force,baseline,6,lab-control,origem-controle,accepted
+FTP / brute force,protected,1,lab-a,origem-a,denied
+FTP / brute force,protected,2,lab-a,origem-a,denied
+FTP / brute force,protected,3,lab-a,origem-a,denied
+FTP / brute force,protected,4,lab-a,origem-a,rate_limited
+FTP / brute force,protected,5,lab-a,origem-a,rate_limited
+FTP / brute force,protected,6,lab-control,origem-controle,mfa_required
+Web / DVWA,baseline,1,lab-b,origem-b,denied
+Web / DVWA,baseline,2,lab-b,origem-b,denied
+Web / DVWA,baseline,3,lab-b,origem-b,denied
+Web / DVWA,baseline,4,lab-b,origem-b,denied
+Web / DVWA,baseline,5,lab-b,origem-b,accepted
+Web / DVWA,baseline,6,lab-control,origem-controle,accepted
+Web / DVWA,protected,1,lab-b,origem-b,denied
+Web / DVWA,protected,2,lab-b,origem-b,denied
+Web / DVWA,protected,3,lab-b,origem-b,denied
+Web / DVWA,protected,4,lab-b,origem-b,rate_limited
+Web / DVWA,protected,5,lab-b,origem-b,rate_limited
+Web / DVWA,protected,6,lab-control,origem-controle,mfa_required
+SMB / password spraying,baseline,1,lab-1,origem-c,denied
+SMB / password spraying,baseline,2,lab-2,origem-c,denied
+SMB / password spraying,baseline,3,lab-3,origem-c,denied
+SMB / password spraying,baseline,4,lab-4,origem-c,denied
+SMB / password spraying,baseline,5,lab-5,origem-c,accepted
+SMB / password spraying,baseline,6,lab-control,origem-controle,accepted
+SMB / password spraying,protected,1,lab-1,origem-c,denied
+SMB / password spraying,protected,2,lab-2,origem-c,denied
+SMB / password spraying,protected,3,lab-3,origem-c,denied
+SMB / password spraying,protected,4,lab-4,origem-c,denied
+SMB / password spraying,protected,5,lab-5,origem-c,rate_limited
+SMB / password spraying,protected,6,lab-control,origem-controle,mfa_required
+Web / credential stuffing,baseline,1,lab-1,origem-d,denied
+Web / credential stuffing,baseline,2,lab-2,origem-d,denied
+Web / credential stuffing,baseline,3,lab-3,origem-d,denied
+Web / credential stuffing,baseline,4,lab-4,origem-d,denied
+Web / credential stuffing,baseline,5,lab-5,origem-d,accepted
+Web / credential stuffing,baseline,6,lab-control,origem-controle,accepted
+Web / credential stuffing,protected,1,lab-1,origem-d,denied
+Web / credential stuffing,protected,2,lab-2,origem-d,denied
+Web / credential stuffing,protected,3,lab-3,origem-d,denied
+Web / credential stuffing,protected,4,lab-4,origem-d,denied
+Web / credential stuffing,protected,5,lab-5,origem-d,rate_limited
+Web / credential stuffing,protected,6,lab-control,origem-controle,mfa_required
