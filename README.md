@@ -123,3 +123,5 @@ Consulte [referências oficiais e contexto de atualização](docs/referencias.md
 ## Outros laboratórios da formação DIO
 
 - [Malware Analysis & Defense Lab](labs/malware-defense/README.md): ransomware, keylogging, telemetria sintética, detecção e resposta defensiva.
+
+- [GuardAI — Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades](labs/guardai/README.md): DIO Agent, Hermes, AppSec, SQL Injection, matriz de risco e testes de regressão.
