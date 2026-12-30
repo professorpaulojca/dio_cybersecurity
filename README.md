@@ -118,3 +118,8 @@ A autenticação deve ser tratada como um conjunto de controles preventivos, det
 ## 10. Referências
 
 Consulte [referências oficiais e contexto de atualização](docs/referencias.md). Material educacional: use exclusivamente ambientes próprios ou formalmente autorizados.
+
+
+## Outros laboratórios da formação DIO
+
+- [Malware Analysis & Defense Lab](labs/malware-defense/README.md): ransomware, keylogging, telemetria sintética, detecção e resposta defensiva.
